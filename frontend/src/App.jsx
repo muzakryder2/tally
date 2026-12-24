@@ -288,7 +288,7 @@ export const App = () => {
   const deleteCheckedItems = async () => {
     if (!selectedList || checkedCount === 0) return;
 
-    if (!window.confirm("Delete checked items from hthis list?")) return;
+    if (!window.confirm("Delete checked items from this list?")) return;
 
     try {
       const res = await authenticatedFetch(
@@ -424,7 +424,7 @@ export const App = () => {
           </button> */}
         </header>
 
-        <div className="grid min-h-[calc(100vh-6.25rem)] md:grid-cols-[270px_1fr] lg:grid-cols-[310px_1fr]">
+        <div className="grid-cols-1 grid min-h-[calc(100vh-6.25rem)] md:grid-cols-[270px_1fr] lg:grid-cols-[310px_1fr]">
           <aside className="border-b border-black/[0.07] bg-[#f6f4ee] px-4 py-5 md:border-r md:border-b-0 md:px-5 md:py-8">
             <Show when="signed-in">
               <div className="mb-4 flex items-center justify-between px-2">
@@ -491,7 +491,7 @@ export const App = () => {
                     onChange={(event) => setNewList(event.target.value)}
                     placeholder="List name"
                     aria-label="New list name"
-                    className="w-full border-b border-black/10 bg-transparent px-1 py-2 text-[13px] outline-none placeholder:text-[#aaa79d] focus:border-[#2f5d50]"
+                    className="w-full border-b border-black/10 bg-transparent px-1 py-2 text-base md:text-[14px] outline-none placeholder:text-[#aaa79d] focus:border-[#2f5d50]"
                   />
                   <div className="mt-3 flex gap-2">
                     <button className="rounded-lg bg-[#2f5d50] px-3 py-1.5 text-[11px] font-semibold text-white">
@@ -664,7 +664,7 @@ export const App = () => {
                         onChange={(event) => setNewItem(event.target.value)}
                         placeholder="Add a new item..."
                         aria-label="New checklist item"
-                        className="h-12 w-full bg-transparent text-[14px] outline-none placeholder:text-[#aaa79e]"
+                        className="h-12 w-full bg-transparent text-base md:text-[14px] outline-none placeholder:text-[#aaa79e]"
                       />
                     </div>
                     <button
