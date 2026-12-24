@@ -8,7 +8,7 @@ import {
 } from "@clerk/react";
 import toast from "react-hot-toast";
 
-const BASE_URL = "http://localhost:3000/api/lists";
+const BASE_URL = "/api/lists";
 
 function CheckIcon() {
   return (

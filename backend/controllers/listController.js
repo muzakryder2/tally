@@ -123,7 +123,7 @@ export const updateListById = async (req, res) => {
       });
     }
 
-    const updatedList = await List.findByIdAndUpdate(
+    const updatedList = await List.findOneAndUpdate(
       { _id: req.params.id, ownerId: userId },
       updates,
       {
